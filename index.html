@@ -122,7 +122,7 @@ section.alt{background:var(--soft)}
 
 .skills{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-bottom:56px}
 .skills h3{font:600 20px var(--sans);margin-bottom:14px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
-.skills p{margin:0;font-size:15.5px}
+.skills p{margin:0 0 10px;font-size:15.5px}
 
 /* footer */
 footer{background:var(--navy);color:var(--white);padding:72px 0 40px}
@@ -265,74 +265,66 @@ footer .fine{margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,
   <div class="wrap">
     <div class="sec-head">
       <div class="label">Journey</div>
-      <h2>Experience, education, and involvement</h2>
+      <h2>Education, experience, and involvement</h2>
     </div>
     <div class="tabs" role="tablist" aria-label="Journey">
-      <button role="tab" aria-selected="true" aria-controls="p-work" id="t-work">Work experience</button>
-      <button role="tab" aria-selected="false" aria-controls="p-edu" id="t-edu" tabindex="-1">Education</button>
-      <button role="tab" aria-selected="false" aria-controls="p-org" id="t-org" tabindex="-1">Organisations</button>
-      <button role="tab" aria-selected="false" aria-controls="p-vol" id="t-vol" tabindex="-1">Volunteering</button>
+      <button role="tab" aria-selected="true" aria-controls="p-edu" id="t-edu">Education</button>
+      <button role="tab" aria-selected="false" aria-controls="p-work" id="t-work" tabindex="-1">Experience</button>
+      <button role="tab" aria-selected="false" aria-controls="p-inv" id="t-inv" tabindex="-1">Involvement</button>
     </div>
 
-    <div class="panel" role="tabpanel" id="p-work" aria-labelledby="t-work">
-      <div class="item"><div class="when">Mar 2022 to Aug 2023</div><div>
-        <h3>Contract Executive, Procurement Contract</h3>
-        <div class="org">PT Indonesia Weda Bay Industrial Park (IWIP), full-time</div>
-        <ul>
-          <li>Joined as Procurement Administrative Assistant (ERP data entry for 3 subsidiaries, 80+ purchase orders) and was promoted to Contract Executive.</li>
-          <li>Reviewed procurement contract documents (30 to 80 per week, up to 150 at peak) for accuracy, completeness, and compliance before approval.</li>
-          <li>Supported the procure-to-pay process (purchase orders, payment requests, settlement tracking) for 8 to 10 subsidiary companies, checking that contract terms, documents, and payment amounts matched.</li>
-          <li>In a parallel role, handled ERP data entry for 40+ subsidiaries, checking data from other teams before it went into the system.</li>
-          <li>Worked with Procurement, Logistics, Finance, Tax, and Risk Control teams to keep contracts, deliveries, and supplier payments on schedule.</li>
-          <li>Used Kingdee ERP, Weaver, and Tencent BPM daily to monitor purchase orders and payment requests through the approval flow.</li>
-        </ul></div></div>
-      <div class="item"><div class="when">Feb to Jul 2019</div><div>
-        <h3>Teaching Assistant</h3>
-        <div class="org">Faculty of Philosophy, UGM, freelance</div>
-        <ul>
-          <li>Assisted lecturers in assessing assignments and exams for undergraduate courses.</li>
-          <li>Coordinated with teaching assistants from parallel classes to keep grading consistent.</li>
-        </ul></div></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-edu" aria-labelledby="t-edu" hidden>
+    <div class="panel" role="tabpanel" id="p-edu" aria-labelledby="t-edu">
       <div class="item"><div class="when">2025 to 2026</div><div>
         <h3>MBA, Sustainability Management</h3>
         <div class="org">Universitas Gadjah Mada, graduation ceremony January 2027</div>
         <ul>
-          <li>Research focus: how carbon-intensive companies build decarbonisation capabilities while pursuing growth (thesis defended October 2026).</li>
+          <li>For my thesis, I wanted to understand how a carbon-intensive company can keep expanding while it decarbonises. I studied a listed Indonesian petrochemical company from 2022 to Q1 2026, using annual reports, sustainability reports, and Refinitiv data (emission intensity, ESG scores), and presented the findings to a panel of three examiners in October 2026.</li>
           <li>Relevant coursework: Strategic Management, Operations and Technology Management, ESG Investment and Reporting, Research Methods.</li>
         </ul></div></div>
       <div class="item"><div class="when">2016 to 2021</div><div>
         <h3>Bachelor of Philosophy, Social and Politics</h3>
         <div class="org">Universitas Gadjah Mada</div>
-        <ul><li>Improved Academic Achievement Scholarship, Ministry of Research and Higher Education (2019).</li></ul></div></div>
+        <ul><li>Received the Improved Academic Achievement Scholarship from the Ministry of Research and Higher Education in 2019.</li></ul></div></div>
     </div>
 
-    <div class="panel" role="tabpanel" id="p-org" aria-labelledby="t-org" hidden>
+    <div class="panel" role="tabpanel" id="p-work" aria-labelledby="t-work" hidden>
+      <div class="item"><div class="when">Mar 2022 to Aug 2023</div><div>
+        <h3>Contract Executive, Procurement Contract</h3>
+        <div class="org">PT Indonesia Weda Bay Industrial Park (IWIP), full-time</div>
+        <ul>
+          <li>I joined as a Procurement Administrative Assistant, entering 80+ purchase orders into the ERP for 3 subsidiaries, and was later given the Contract Executive role while keeping the admin work.</li>
+          <li>In that role I reviewed 30 to 80 procurement contracts a week (up to 150 at peak) for accuracy and compliance, and flagged issues before approval so they were fixed before payments moved forward.</li>
+          <li>I supported the procure-to-pay process for 8 to 10 subsidiaries, matching contract terms, documents, and payment amounts, and followed up with Procurement, Logistics, Finance, Tax, and Risk Control to keep deliveries and payments on schedule. I set myself a target of clearing approvals and payment requests within 3 days.</li>
+          <li>In a parallel role, I checked data from other teams before entering it into the ERP for 40+ subsidiaries (Kingdee ERP, Weaver, Tencent BPM) and prepared regular operational reports.</li>
+        </ul></div></div>
+      <div class="item"><div class="when">Feb to Jul 2019</div><div>
+        <h3>Teaching Assistant</h3>
+        <div class="org">Faculty of Philosophy, UGM, freelance</div>
+        <ul>
+          <li>I helped lecturers grade assignments and exams for undergraduate courses, and coordinated with assistants from parallel classes so grading stayed consistent across sections.</li>
+        </ul></div></div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-inv" aria-labelledby="t-inv" hidden>
+      <div class="item"><div class="when">Aug to Dec 2024</div><div>
+        <h3>Relations Officer</h3>
+        <div class="org">Sustainability Club MM FEB UGM</div>
+        <ul><li>I coordinated communication with partners and participants for sustainability events, and contributed writing to a joint magazine by the graduate program clubs (Inbetween Magazine Issue 01).</li></ul></div></div>
       <div class="item"><div class="when">Feb 2018 to Jan 2020</div><div>
         <h3>Director General of International Cooperation</h3>
         <div class="org">BEM KM UGM (university student executive board)</div>
         <ul>
-          <li>Staff 2018 to 2019, Director General 2019 to 2020.</li>
-          <li>Led the international cooperation division, managing relations and collaboration with partner institutions and student organisations.</li>
-          <li>Supported international events and campus visits: preparation, communication, and on-site coordination.</li>
+          <li>I joined the international cooperation division as staff in 2018 and became Director General in 2019.</li>
+          <li>I led the division, managing relations with partner institutions and student organisations, and supported international events and campus visits from preparation to on-site coordination.</li>
         </ul></div></div>
-      <div class="item"><div class="when">Aug to Dec 2024</div><div>
-        <h3>Relations Officer</h3>
-        <div class="org">Sustainability Club MM FEB UGM</div>
-        <ul><li>Coordinated communication with partners and participants for sustainability-related events.</li></ul></div></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-vol" aria-labelledby="t-vol" hidden>
       <div class="item"><div class="when">Dec 2019 to Feb 2020</div><div>
         <h3>Documentation and Public Relations Coordinator</h3>
         <div class="org">KKN-PPM UGM, Lobalain, Rote Ndao, NTT</div>
-        <ul><li>Lived and worked for 50 days in a remote district on an education and public health program; coordinated documentation and reporting with the university and local stakeholders.</li></ul></div></div>
+        <ul><li>I lived and worked for 50 days in a remote district on an education and public health program, and coordinated documentation and reporting with the university and local stakeholders.</li></ul></div></div>
       <div class="item"><div class="when">Sep 2016 to May 2018</div><div>
         <h3>Liaison Officer</h3>
         <div class="org">SIT Study Abroad Indonesia</div>
-        <ul><li>Supported communication and academic coordination for international students in academic and cultural programmes.</li></ul></div></div>
+        <ul><li>I supported communication and academic coordination for international students in academic and cultural programmes.</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -342,17 +334,21 @@ footer .fine{margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,
     <div class="sec-head"><div class="label">More</div><h2>Skills, certifications, and languages</h2></div>
     <div class="skills">
       <div><h3>Working skills</h3><p>Contract review and compliance checks, procure-to-pay support, purchase order and payment tracking, ERP data checking, operational reporting, spreadsheet analysis, ESG and emissions data review, process mapping and SOP writing</p></div>
-      <div><h3>Tools</h3><p>Microsoft Excel, Word, and PowerPoint, Google Sheets, Kingdee ERP, Weaver, Tencent BPM, Refinitiv, Osiris, Atlas.ti, Canva</p></div>
+      <div><h3>Tools</h3>
+        <p><strong>Office and collaboration:</strong> Microsoft 365 (Excel, Word, PowerPoint, Outlook, Teams), Google Workspace (Sheets, Docs, Slides, Drive)</p>
+        <p><strong>Research and data:</strong> Refinitiv, Osiris, Atlas.ti</p>
+        <p><strong>Business systems:</strong> Kingdee ERP, Weaver, Tencent BPM</p>
+        <p><strong>AI tools:</strong> Claude, Gemini, ChatGPT, NotebookLM</p>
+        <p><strong>Design:</strong> Canva</p></div>
     </div>
     <div class="cols">
       <div>
         <h3>Certifications</h3>
         <ul>
           <li><span>Gemini Certified University Student</span><span>Google for Education, 2026</span></li>
-          <li><span>Data Analytics Mini Course</span><span>RevoU, 2026</span></li>
           <li><span>Forest Carbon Literacy Course</span><span>FOCUS UGM, 2025 to 2026</span></li>
           <li><span>Introduction to Sustainable Finance</span><span>SGFC x SMU, in progress</span></li>
-          <li><span>McKinsey Forward Program</span><span>In progress</span></li>
+          <li><span>McKinsey.org Forward Program, Core Skills Level</span><span>McKinsey.org, 2026</span></li>
         </ul>
       </div>
       <div>
